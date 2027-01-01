@@ -23,6 +23,8 @@
 | ZXHN F680 V6.0 (RT-GM-5) | **4** | MAC + GPON SN required (`--mac`, `--serial-number`) |
 | ZXSLC SR7410 (BE7200 Pro+) | **4** |       |
 | ZXSLC SR7110 / SR7115 (BE5100 Pro+) | **4** | key uses the `SR7110` platform prefix |
+| ZXSLC SR1000 (Nebula main router) | **4** | key uses the `SR1000` platform prefix |
+| ZXSLC SR6107 (E2631 platform) | **4** | shares the `E2631` key with `ZXHN E2631` / `ZXSLC SR6105` |
 
 # Unsupported
 
