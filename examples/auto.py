@@ -41,6 +41,10 @@ KNOWN_KEYPAIRS = [
     ("SR7410Key80748010", "SR7410Iv80748010"),
     #  ZTE 晴天 BE5100 Pro+ / ZXSLC SR7110 / SR7115 Payload 4 (key prefix is the SR7110 platform code)
     ("SR7110Key80718010", "SR7110Iv80718010"),
+    #  ZTE Nebula SR1000 Payload 4 (curUpgradeKey 0x0238 / 0x002E; key prefix is the SR1000 platform code)
+    ("SR1000Key0238002E", "SR1000Iv0238002E"),
+    #  ZTE ZXHN E2631 / ZXSLC SR6105 / SR6107 Payload 4 (curUpgradeKey 0x1351 / 0x5211; shared E1630 baseboard)
+    ("E2631Key13515211", "E2631Iv13515211"),
 ]
 
 KNOWN_PASSWORD_KEYPAIR_SUFFIXES = [
